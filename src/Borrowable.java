@@ -1,0 +1,4 @@
+interface Borrowable {
+
+   void isAvailable();
+}
